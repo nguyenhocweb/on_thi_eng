@@ -10,11 +10,30 @@
 </head>
 <body>
   <header class="topbar">
-    <div class="brand">
-      <div class="brand-mark" aria-hidden="true">DTU</div>
-      <div>
-        <div class="brand-title">Speaking Level 3 · Smooth Skills</div>
-        <div class="brand-subtitle">Ôn tập dịch từng chữ &amp; Mô phỏng đề thi 3 phần (10 điểm)</div>
+    <div class="topbar-start">
+      <button
+        id="quick-nav-toggle"
+        class="hamburger-btn"
+        type="button"
+        aria-label="Mở tổng quan các Unit, phần và câu"
+        aria-expanded="false"
+        aria-controls="quick-nav-drawer"
+        title="Mở tổng quan các Unit, phần và câu"
+      >
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+        <span class="hamburger-label">Mục lục</span>
+      </button>
+
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">DTU</div>
+        <div>
+          <div class="brand-title">Speaking Level 3 · Smooth Skills</div>
+          <div class="brand-subtitle">Ôn tập dịch từng chữ &amp; Mô phỏng đề thi 3 phần (10 điểm)</div>
+        </div>
       </div>
     </div>
 
@@ -70,6 +89,7 @@
   <!-- Components & Views -->
   <script defer src="js/components/charts.js"></script>
   <script defer src="js/components/sentenceBlock.js"></script>
+  <script defer src="js/components/quickNavDrawer.js"></script>
   <script defer src="js/views/studyView.js"></script>
   <script defer src="js/views/examView.js"></script>
   <script defer src="js/views/vocabView.js"></script>

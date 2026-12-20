@@ -67,6 +67,42 @@ textarea:focus-visible,
   flex-wrap: wrap;
 }
 
+.topbar-start {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.hamburger-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-3);
+  min-height: 38px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-default);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.hamburger-btn:hover {
+  background: var(--bg-subtle);
+  border-color: var(--border-strong);
+}
+
+.hamburger-btn[aria-expanded="true"] {
+  background: var(--brand-soft);
+  border-color: var(--brand-border);
+  color: var(--brand-primary);
+}
+
 .brand {
   display: flex;
   align-items: center;
@@ -175,6 +211,17 @@ textarea:focus-visible,
 }
 
 /* Responsive Breakpoints */
+@media (max-width: 1120px) {
+  .hamburger-label {
+    display: none;
+  }
+
+  .hamburger-btn {
+    padding: var(--space-2);
+    width: 38px;
+  }
+}
+
 @media (max-width: 960px) {
   .study-layout {
     grid-template-columns: 1fr;

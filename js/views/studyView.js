@@ -71,6 +71,7 @@ window.DTU_VIEWS.studyView = (function () {
 
     const headerCard = document.createElement('section');
     headerCard.className = 'card';
+    headerCard.id = `nav-unit-${currentItem.id}`;
     const h1 = document.createElement('h1');
     h1.className = 'section-heading';
     h1.textContent = `${currentItem.badge} — ${currentItem.title}`;
@@ -135,6 +136,7 @@ window.DTU_VIEWS.studyView = (function () {
     // Part I
     const p1Card = document.createElement('section');
     p1Card.className = 'card';
+    p1Card.id = 'nav-ticket1-part1';
     p1Card.innerHTML = `<h2 class="section-heading">${part1.title}</h2>`;
     p1Card.appendChild(
       sb.create({
@@ -152,6 +154,7 @@ window.DTU_VIEWS.studyView = (function () {
     // Part II
     const p2Card = document.createElement('section');
     p2Card.className = 'card';
+    p2Card.id = 'nav-ticket1-part2';
     p2Card.innerHTML = `<h2 class="section-heading">${part2.title}</h2>`;
     p2Card.appendChild(
       sb.create({
@@ -190,6 +193,7 @@ window.DTU_VIEWS.studyView = (function () {
     // Part III
     const p3Card = document.createElement('section');
     p3Card.className = 'card';
+    p3Card.id = 'nav-ticket1-part3';
     p3Card.innerHTML = `<h2 class="section-heading">${part3.title}</h2>`;
     p3Card.appendChild(
       sb.create({
@@ -283,6 +287,7 @@ window.DTU_VIEWS.studyView = (function () {
       if (matchedQs.length > 0) {
         const qHeading = document.createElement('h2');
         qHeading.className = 'section-heading';
+        qHeading.id = `nav-${unit.id}-questions`;
         qHeading.style.marginTop = '0.5rem';
         qHeading.textContent = `Phần I & II — Câu hỏi ôn tập (${matchedQs.length})`;
         container.appendChild(qHeading);
@@ -306,6 +311,7 @@ window.DTU_VIEWS.studyView = (function () {
       if (matchedTopics.length > 0) {
         const tHeading = document.createElement('h2');
         tHeading.className = 'section-heading';
+        tHeading.id = `nav-${unit.id}-topics`;
         tHeading.style.marginTop = '1.25rem';
         tHeading.textContent = `Phần III — Topic Development (${matchedTopics.length})`;
         container.appendChild(tHeading);
@@ -339,6 +345,7 @@ window.DTU_VIEWS.studyView = (function () {
   function renderQuestionCard(q, displayIndex, appState, saved) {
     const card = document.createElement('article');
     card.className = 'card';
+    card.id = `nav-${q.id}`;
 
     const header = document.createElement('div');
     header.className = 'card-header';
@@ -439,6 +446,7 @@ window.DTU_VIEWS.studyView = (function () {
   function renderTopicCard(topic, appState) {
     const card = document.createElement('article');
     card.className = 'card';
+    card.id = `nav-${topic.id}`;
 
     const title = document.createElement('h3');
     title.className = 'section-heading';

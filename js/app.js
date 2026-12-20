@@ -16,6 +16,47 @@
   const tabs = document.querySelectorAll('.nav-tab');
   const rateSelect = document.getElementById('tts-rate');
   const hideToggle = document.getElementById('toggle-global-hide');
+  const quickNavToggle = document.getElementById('quick-nav-toggle');
+
+  function highlightAndScrollTo(anchorId) {
+    if (!anchorId) return;
+    const target = document.getElementById(anchorId);
+    if (!target) return;
+
+    const topbar = document.querySelector('.topbar');
+    const offset = (topbar ? topbar.getBoundingClientRect().height : 64) + 16;
+    target.style.scrollMarginTop = `${Math.ceil(offset)}px`;
+    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    target.classList.remove('is-jump-target');
+    void target.offsetWidth;
+    target.classList.add('is-jump-target');
+    setTimeout(() => target.classList.remove('is-jump-target'), 1900);
+  }
+
+  function navigateToStudyTarget({ unitId, filter, anchorId }) {
+    const alreadyVisible =
+      appState.mode === 'study' &&
+      appState.activeUnitId === unitId &&
+      !appState.studySearch &&
+      (!anchorId || Boolean(document.getElementById(anchorId)));
+
+    if (!alreadyVisible) {
+      appState.activeUnitId = unitId;
+      appState.studySearch = '';
+      appState.studyFilter = filter || 'all';
+      switchMode('study');
+    }
+
+    requestAnimationFrame(() => highlightAndScrollTo(anchorId));
+  }
+
+  if (quickNavToggle && window.DTU_COMPONENTS && window.DTU_COMPONENTS.quickNavDrawer) {
+    window.DTU_COMPONENTS.quickNavDrawer.create({
+      toggleBtn: quickNavToggle,
+      getAppState: () => appState,
+      onNavigate: navigateToStudyTarget
+    });
+  }
 
   if (rateSelect) {
     rateSelect.value = String(appState.ttsRate);
