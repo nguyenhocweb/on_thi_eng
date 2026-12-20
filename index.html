@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DTU Speaking Level 3 — Ôn tập &amp; Mô phỏng Đề thi (Smooth Skills)</title>
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">DTU</div>
+      <div>
+        <div class="brand-title">Speaking Level 3 · Smooth Skills</div>
+        <div class="brand-subtitle">Ôn tập dịch từng chữ &amp; Mô phỏng đề thi 3 phần (10 điểm)</div>
+      </div>
+    </div>
+
+    <nav class="nav-tabs" role="tablist" aria-label="Chế độ học tập">
+      <button class="nav-tab" role="tab" id="tab-study" data-mode="study" aria-selected="true">
+        Ôn tập theo Unit
+      </button>
+      <button class="nav-tab" role="tab" id="tab-exam" data-mode="exam" aria-selected="false">
+        Mô phỏng Đề thi
+      </button>
+      <button class="nav-tab" role="tab" id="tab-vocab" data-mode="vocab" aria-selected="false">
+        Từ vựng &amp; Mẹo thi
+      </button>
+      <button class="nav-tab" role="tab" id="tab-history" data-mode="history" aria-selected="false">
+        Lịch sử &amp; Tiến độ
+      </button>
+    </nav>
+
+    <div class="topbar-controls">
+      <label for="tts-rate" class="sr-only">Tốc độ đọc mẫu</label>
+      <select id="tts-rate" class="select-sm" title="Tốc độ giọng đọc tiếng Anh">
+        <option value="0.75">Đọc chậm (0.75x)</option>
+        <option value="0.95" selected>Đọc chuẩn (0.95x)</option>
+        <option value="1.15">Đọc nhanh (1.15x)</option>
+      </select>
+      <button id="toggle-global-hide" class="btn btn-sm" type="button" title="Ẩn/hiện tất cả đáp án mẫu để tự luyện nói">
+        Ẩn đáp án mẫu
+      </button>
+    </div>
+  </header>
+
+  <main id="app-root" class="app-shell" aria-live="polite">
+    <noscript>
+      <div class="notice notice-danger">
+        Ứng dụng cần bật JavaScript để chạy chế độ mô phỏng đề thi và dịch từng chữ.
+      </div>
+    </noscript>
+  </main>
+
+  <!-- Data Modules -->
+  <script defer src="js/data/dictionary.js"></script>
+  <script defer src="js/data/ticket1.js"></script>
+  <script defer src="js/data/unit1.js"></script>
+  <script defer src="js/data/unit2.js"></script>
+  <script defer src="js/data/unit3.js"></script>
+  <script defer src="js/data/unit4.js"></script>
+
+  <!-- Services -->
+  <script defer src="js/services/storage.js"></script>
+  <script defer src="js/services/speech.js"></script>
+  <script defer src="js/services/glosser.js"></script>
+
+  <!-- Components & Views -->
+  <script defer src="js/components/charts.js"></script>
+  <script defer src="js/components/sentenceBlock.js"></script>
+  <script defer src="js/views/studyView.js"></script>
+  <script defer src="js/views/examView.js"></script>
+  <script defer src="js/views/vocabView.js"></script>
+  <script defer src="js/app.js"></script>
+</body>
+</html>

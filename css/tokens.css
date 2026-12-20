@@ -1,0 +1,61 @@
+:root {
+  /* Color Palette - Academic Editorial Studio */
+  --bg-canvas: #f7f5f0;
+  --bg-surface: #ffffff;
+  --bg-subtle: #efece4;
+  --bg-muted: #e6e2d8;
+
+  --text-primary: #172026;
+  --text-secondary: #4a5562;
+  --text-muted: #6b7684;
+
+  --brand-primary: #0f4c5c;
+  --brand-primary-hover: #0a3844;
+  --brand-soft: #e6f0f2;
+  --brand-border: #b8d3d9;
+
+  --accent-amber: #b45309;
+  --accent-amber-bg: #fef3c7;
+  --accent-amber-border: #f59e0b;
+
+  --success-text: #166534;
+  --success-bg: #dcfce7;
+  --success-border: #86efac;
+
+  --danger-text: #991b1b;
+  --danger-bg: #fee2e2;
+  --danger-border: #fca5a5;
+
+  --border-default: #dedad0;
+  --border-strong: #c8c2b4;
+
+  /* Typography */
+  --font-sans: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Spacing Scale (0.25rem increments) */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+
+  /* Radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-full: 9999px;
+
+  /* Elevation */
+  --shadow-sm: 0 1px 2px rgba(23, 32, 38, 0.06);
+  --shadow-md: 0 4px 12px rgba(23, 32, 38, 0.08);
+  --shadow-focus: 0 0 0 3px rgba(15, 76, 92, 0.24);
+
+  /* Layout */
+  --topbar-height: 64px;
+  --sidebar-width: 280px;
+  --content-max-width: 900px;
+}
