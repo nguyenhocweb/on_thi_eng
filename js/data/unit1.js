@@ -183,7 +183,32 @@ window.DTU_DATA.unit1 = {
       },
       suggestions: [
         {
-          label: 'Bài mẫu chuẩn 5 phần (Healthy Eating)',
+          label: 'Bản siêu ngắn (Dễ học thuộc)',
+          paragraphs: [
+            {
+              en: 'Hello everyone. Today, I’d like to talk about healthy eating. It gives us energy and keeps us healthy.',
+              vi: 'Xin chào mọi người. Hôm nay, tôi muốn nói về việc ăn uống lành mạnh. Nó mang lại cho chúng ta năng lượng và giúp chúng ta khỏe mạnh.'
+            },
+            {
+              en: 'First, we should eat fruits, vegetables, brown rice, fish, and eggs every day.',
+              vi: 'Thứ nhất, chúng ta nên ăn trái cây, rau củ, gạo lứt, cá và trứng mỗi ngày.'
+            },
+            {
+              en: 'Second, we should avoid fast food, salty snacks, sweets, and fizzy drinks.',
+              vi: 'Thứ hai, chúng ta nên tránh đồ ăn nhanh, đồ ăn vặt mặn, đồ ngọt và nước ngọt có ga.'
+            },
+            {
+              en: 'Third, we should drink plenty of water, never skip breakfast, and cook at home.',
+              vi: 'Thứ ba, chúng ta nên uống nhiều nước, không bao giờ bỏ bữa sáng và nấu ăn ở nhà.'
+            },
+            {
+              en: 'In conclusion, healthy eating helps us feel better and live a healthier life. Thank you!',
+              vi: 'Tóm lại, ăn uống lành mạnh giúp chúng ta cảm thấy tốt hơn và sống một cuộc sống khỏe mạnh hơn. Cảm ơn mọi người!'
+            }
+          ]
+        },
+        {
+          label: 'Bản đầy đủ 5 phần (Gốc)',
           paragraphs: [
             {
               en: 'Good morning, everyone. Today, I’d like to talk about healthy eating. Eating a balanced diet is essential because it provides our body with the nutrients and energy we need. In my talk, I’m going to discuss healthy foods, foods we should avoid, and some useful tips for eating well.',

@@ -129,7 +129,28 @@ window.DTU_DATA.unit4 = {
       },
       suggestions: [
         {
-          label: 'Sample Report (Theo tài liệu ôn tập)',
+          label: 'Bản siêu ngắn (Dễ học thuộc)',
+          paragraphs: [
+            {
+              en: 'The chart compares changes in eating habits from 2020 to 2025 due to globalisation.',
+              vi: 'Biểu đồ so sánh những thay đổi trong thói quen ăn uống từ năm 2020 đến năm 2025 do toàn cầu hóa.'
+            },
+            {
+              en: 'First, fast food doubled from 30% to 60%. In contrast, traditional food dropped sharply from 55% to 20%.',
+              vi: 'Thứ nhất, đồ ăn nhanh tăng gấp đôi từ 30% lên 60%. Ngược lại, đồ ăn truyền thống giảm mạnh từ 55% xuống 20%.'
+            },
+            {
+              en: 'Meanwhile, processed food had a small rise from 15% to 20%.',
+              vi: 'Trong khi đó, thực phẩm chế biến sẵn tăng nhẹ từ 15% lên 20%.'
+            },
+            {
+              en: 'Overall, people eat more fast food and less traditional food because of globalisation. Thank you!',
+              vi: 'Nhìn chung, mọi người ăn nhiều đồ ăn nhanh hơn và ít đồ ăn truyền thống hơn vì toàn cầu hóa. Cảm ơn mọi người!'
+            }
+          ]
+        },
+        {
+          label: 'Sample Report (Bản đầy đủ gốc)',
           paragraphs: [
             {
               en: 'The chart shows how eating habits changed from 2020 to 2025 because of globalisation. It compares how much people ate fast food, traditional food and processed food.',
@@ -162,7 +183,32 @@ window.DTU_DATA.unit4 = {
       },
       suggestions: [
         {
-          label: 'Bài mẫu hoàn chỉnh (Globalisation)',
+          label: 'Bản siêu ngắn (Dễ học thuộc)',
+          paragraphs: [
+            {
+              en: 'Hello everyone. Today, I’d like to talk about the effects of globalisation on the economy and everyday life.',
+              vi: 'Xin chào mọi người. Hôm nay, tôi muốn nói về tác động của toàn cầu hóa đối với nền kinh tế và đời sống hằng ngày.'
+            },
+            {
+              en: 'First, for the economy, it creates online jobs and brings international food, clothes, and electronics.',
+              vi: 'Thứ nhất, về kinh tế, nó tạo ra việc làm trực tuyến và mang đến đồ ăn, quần áo, đồ điện tử quốc tế.'
+            },
+            {
+              en: 'Second, in everyday life, we can join online classes and enjoy foreign films and music.',
+              vi: 'Thứ hai, trong đời sống hằng ngày, chúng ta có thể tham gia lớp học trực tuyến và thưởng thức phim ảnh, âm nhạc nước ngoài.'
+            },
+            {
+              en: 'However, it also causes more pollution and makes traditional customs disappear.',
+              vi: 'Tuy nhiên, nó cũng gây ra nhiều ô nhiễm hơn và khiến các phong tục truyền thống biến mất.'
+            },
+            {
+              en: 'In conclusion, globalisation brings many benefits, but we should protect our culture and nature. Thank you!',
+              vi: 'Tóm lại, toàn cầu hóa mang lại nhiều lợi ích, nhưng chúng ta nên bảo vệ văn hóa và thiên nhiên của mình. Cảm ơn mọi người!'
+            }
+          ]
+        },
+        {
+          label: 'Bài mẫu hoàn chỉnh (Bản đầy đủ gốc)',
           paragraphs: [
             {
               en: 'Hello everyone! Today, we are going to talk about the effects of globalisation on the economy and everyday life. Globalisation is important because it helps people connect, travel and share ideas. Without globalisation, we cannot easily enjoy products, culture and knowledge from other countries.',

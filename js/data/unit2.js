@@ -206,7 +206,28 @@ window.DTU_DATA.unit2 = {
       },
       suggestions: [
         {
-          label: 'Suggestion 1 (Nhớ ý chính)',
+          label: 'Bản siêu ngắn (Dễ học thuộc)',
+          paragraphs: [
+            {
+              en: 'Hello everyone. Today, I’d like to talk about the positive and negative aspects of fashion.',
+              vi: 'Xin chào mọi người. Hôm nay, tôi muốn nói về những mặt tích cực và tiêu cực của thời trang.'
+            },
+            {
+              en: 'First, fashion has positive sides. It helps us show our personality, be more creative, and feel more confident.',
+              vi: 'Thứ nhất, thời trang có những mặt tích cực. Nó giúp chúng ta thể hiện cá tính, sáng tạo hơn và cảm thấy tự tin hơn.'
+            },
+            {
+              en: 'However, fashion also has negative sides. Expensive trends can waste money, create pressure, and fast fashion harms the environment.',
+              vi: 'Tuy nhiên, thời trang cũng có những mặt tiêu cực. Xu hướng đắt đỏ có thể gây tốn tiền, tạo áp lực và thời trang nhanh gây hại cho môi trường.'
+            },
+            {
+              en: 'In conclusion, fashion has both good and bad sides, so we should choose clothes wisely. Thank you!',
+              vi: 'Tóm lại, thời trang có cả mặt tốt và mặt xấu, nên chúng ta cần chọn quần áo một cách khôn ngoan. Cảm ơn mọi người!'
+            }
+          ]
+        },
+        {
+          label: 'Suggestion 1 (Bản đầy đủ gốc)',
           paragraphs: [
             {
               en: 'Hi everyone. Today, I would like to talk about the positive and negative aspects of fashion.',
@@ -245,6 +266,27 @@ window.DTU_DATA.unit2 = {
         ]
       },
       suggestions: [
+        {
+          label: 'Bản siêu ngắn (Dễ học thuộc)',
+          paragraphs: [
+            {
+              en: 'Hello everyone. Today, I’d like to talk about how fashion influences teenagers.',
+              vi: 'Xin chào mọi người. Hôm nay, tôi muốn nói về việc thời trang ảnh hưởng đến thanh thiếu niên như thế nào.'
+            },
+            {
+              en: 'First, fashion has positive effects. It helps teenagers express their personality, be creative with different styles, and feel more confident.',
+              vi: 'Thứ nhất, thời trang mang lại những tác động tích cực. Nó giúp thanh thiếu niên thể hiện cá tính, sáng tạo với nhiều phong cách và cảm thấy tự tin hơn.'
+            },
+            {
+              en: 'However, it also has negative effects. Teens may spend too much money, compare themselves on social media, and fast fashion causes pollution.',
+              vi: 'Tuy nhiên, nó cũng có những tác động tiêu cực. Giới trẻ có thể tiêu quá nhiều tiền, so sánh bản thân trên mạng xã hội và thời trang nhanh gây ô nhiễm.'
+            },
+            {
+              en: 'In conclusion, teenagers should choose comfortable clothes that suit their own style. Thank you!',
+              vi: 'Tóm lại, thanh thiếu niên nên chọn quần áo thoải mái và phù hợp với phong cách riêng của mình. Cảm ơn mọi người!'
+            }
+          ]
+        },
         {
           label: 'Suggestion 1 (Ngắn gọn, súc tích)',
           paragraphs: [

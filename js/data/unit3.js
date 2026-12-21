@@ -303,6 +303,35 @@ window.DTU_DATA.unit3 = {
       },
       suggestions: [
         {
+          label: 'Bản siêu ngắn (Dễ học thuộc)',
+          paragraphs: [
+            {
+              en: 'Hello everyone. Today, I’d like to talk about how to save energy at home.',
+              vi: 'Xin chào mọi người. Hôm nay, tôi muốn nói về cách tiết kiệm năng lượng tại nhà.'
+            },
+            {
+              en: 'First, we should use LED bulbs and turn off lights when leaving.',
+              vi: 'Thứ nhất, chúng ta nên dùng bóng đèn LED và tắt đèn khi rời khỏi phòng.'
+            },
+            {
+              en: 'Second, we should turn off the TV and unplug chargers.',
+              vi: 'Thứ hai, chúng ta nên tắt tivi và rút phích cắm bộ sạc.'
+            },
+            {
+              en: 'Third, we should use fans and set the air conditioner to 25 degrees.',
+              vi: 'Thứ ba, chúng ta nên dùng quạt và cài máy điều hòa ở 25 độ.'
+            },
+            {
+              en: 'Finally, we should take shorter showers and air-dry clothes outside.',
+              vi: 'Cuối cùng, chúng ta nên tắm ngắn hơn và phơi quần áo ngoài trời.'
+            },
+            {
+              en: 'In conclusion, small habits save energy, save money, and protect nature. Thank you!',
+              vi: 'Tóm lại, những thói quen nhỏ giúp tiết kiệm năng lượng, tiết kiệm tiền và bảo vệ thiên nhiên. Cảm ơn mọi người!'
+            }
+          ]
+        },
+        {
           label: 'Suggestion 1 (Bám sát 4 nhánh Mindmap)',
           paragraphs: [
             {
@@ -364,6 +393,31 @@ window.DTU_DATA.unit3 = {
         ]
       },
       suggestions: [
+        {
+          label: 'Bản siêu ngắn (Dễ học thuộc)',
+          paragraphs: [
+            {
+              en: 'Hello everyone. Today, I’d like to talk about energy-saving appliances.',
+              vi: 'Xin chào mọi người. Hôm nay, tôi muốn nói về các thiết bị tiết kiệm năng lượng.'
+            },
+            {
+              en: 'First, common examples are LED bulbs, smart fridges, and energy-saving air conditioners.',
+              vi: 'Thứ nhất, các ví dụ phổ biến là bóng đèn LED, tủ lạnh thông minh và máy điều hòa tiết kiệm điện.'
+            },
+            {
+              en: 'Second, they have many benefits because they lower electricity bills, save natural resources, and protect the environment.',
+              vi: 'Thứ hai, chúng có nhiều lợi ích vì giúp giảm hóa đơn tiền điện, tiết kiệm tài nguyên thiên nhiên và bảo vệ môi trường.'
+            },
+            {
+              en: 'Third, to use them well, we should turn on eco mode, unplug chargers, and turn off unused devices.',
+              vi: 'Thứ ba, để sử dụng hiệu quả, chúng ta nên bật chế độ tiết kiệm điện, rút phích cắm sạc và tắt thiết bị không dùng.'
+            },
+            {
+              en: 'In conclusion, everyone should use energy-saving appliances to live greener. Thank you!',
+              vi: 'Tóm lại, mọi người nên dùng thiết bị tiết kiệm năng lượng để sống xanh hơn. Cảm ơn mọi người!'
+            }
+          ]
+        },
         {
           label: 'Suggestion 1 (Mức cơ bản, dễ nhớ)',
           paragraphs: [
