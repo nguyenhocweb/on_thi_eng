@@ -12,104 +12,104 @@ window.DTU_DATA.unit4 = {
       level: 'Part 1 & 2',
       question: 'What is globalisation?',
       questionVi: 'Toàn cầu hóa là gì?',
-      answer: 'Globalisation means that countries and people around the world are becoming more connected. We can share products, ideas, information, and culture more easily.',
-      answerVi: 'Toàn cầu hóa có nghĩa là các quốc gia và con người trên khắp thế giới đang trở nên kết nối với nhau hơn. Chúng ta có thể chia sẻ sản phẩm, ý tưởng, thông tin và văn hóa dễ dàng hơn.'
+      answer: 'It means countries connect and share products, ideas, and culture.',
+      answerVi: 'Nó có nghĩa là các quốc gia kết nối và chia sẻ sản phẩm, ý tưởng và văn hóa.'
     },
     {
       id: 'u4-q2',
       level: 'Part 1 & 2',
       question: 'How does globalisation affect your daily life?',
       questionVi: 'Toàn cầu hóa ảnh hưởng đến cuộc sống hằng ngày của bạn như thế nào?',
-      answer: 'It affects my life in many ways. I can buy foreign products, watch international movies, listen to music from other countries, and communicate with people around the world.',
-      answerVi: 'Nó ảnh hưởng đến cuộc sống của tôi theo nhiều cách. Tôi có thể mua sản phẩm nước ngoài, xem phim quốc tế, nghe nhạc từ các nước khác và giao tiếp với mọi người trên toàn thế giới.'
+      answer: 'I can buy foreign products and enjoy international movies and music.',
+      answerVi: 'Tôi có thể mua sản phẩm nước ngoài và thưởng thức phim ảnh, âm nhạc quốc tế.'
     },
     {
       id: 'u4-q3',
       level: 'Part 1 & 2',
       question: 'What foreign products do you use?',
       questionVi: 'Bạn sử dụng những sản phẩm nước ngoài nào?',
-      answer: 'I use many foreign products, such as smartphones, computers, clothes, and some food and drinks.',
-      answerVi: 'Tôi sử dụng nhiều sản phẩm nước ngoài như điện thoại thông minh, máy tính, quần áo và một số đồ ăn thức uống.'
+      answer: 'I use foreign smartphones, computers, clothes, and food.',
+      answerVi: 'Tôi dùng điện thoại thông minh, máy tính, quần áo và đồ ăn nước ngoài.'
     },
     {
       id: 'u4-q4',
       level: 'Part 1 & 2',
       question: 'What foreign food do you like?',
       questionVi: 'Bạn thích món ăn nước ngoài nào?',
-      answer: 'I like pizza and spaghetti because they are delicious and easy to find in Vietnam.',
-      answerVi: 'Tôi thích pizza và mì Ý vì chúng rất ngon và dễ tìm thấy ở Việt Nam.'
+      answer: 'I like pizza and spaghetti because they are delicious.',
+      answerVi: 'Tôi thích pizza và mì Ý vì chúng rất ngon.'
     },
     {
       id: 'u4-q5',
       level: 'Part 1 & 2',
       question: 'Do you like trying food from other countries?',
       questionVi: 'Bạn có thích thử đồ ăn từ các quốc gia khác không?',
-      answer: 'Yes, I do. I like trying new food because it helps me learn about different cultures.',
-      answerVi: 'Có, tôi thích. Tôi thích thử món ăn mới vì điều đó giúp tôi tìm hiểu về các nền văn hóa khác nhau.'
+      answer: 'Yes, because it helps me learn about other cultures.',
+      answerVi: 'Có, vì điều đó giúp tôi tìm hiểu về các nền văn hóa khác.'
     },
     {
       id: 'u4-q6',
       level: 'Part 1 & 2',
       question: 'How can people learn about other cultures?',
       questionVi: 'Mọi người có thể tìm hiểu về các nền văn hóa khác bằng cách nào?',
-      answer: 'They can travel, watch movies, read books, learn languages, and talk to people from other countries.',
-      answerVi: 'Họ có thể đi du lịch, xem phim, đọc sách, học ngoại ngữ và trò chuyện với người đến từ các quốc gia khác.'
+      answer: 'They can travel, watch movies, and use social media.',
+      answerVi: 'Họ có thể đi du lịch, xem phim và dùng mạng xã hội.'
     },
     {
       id: 'u4-q7',
       level: 'Part 1 & 2',
       question: 'Do you think social media helps people understand other cultures?',
       questionVi: 'Bạn có nghĩ mạng xã hội giúp mọi người hiểu về các nền văn hóa khác không?',
-      answer: 'Yes, I think so. Social media allows us to see how people live, eat, dress, and celebrate special events in other countries.',
-      answerVi: 'Có, tôi nghĩ vậy. Mạng xã hội cho phép chúng ta thấy cách mọi người sống, ăn uống, ăn mặc và tổ chức các dịp đặc biệt ở những quốc gia khác.'
+      answer: 'Yes, because we see how people live in other countries.',
+      answerVi: 'Có, vì chúng ta thấy cách mọi người sống ở các nước khác.'
     },
     {
       id: 'u4-q8',
       level: 'Part 1 & 2',
       question: 'What foreign culture would you like to learn more about?',
       questionVi: 'Bạn muốn tìm hiểu thêm về nền văn hóa nước ngoài nào?',
-      answer: 'I would like to learn more about Japanese culture because Japan has interesting food, traditions, festivals, and history.',
-      answerVi: 'Tôi muốn tìm hiểu thêm về văn hóa Nhật Bản vì Nhật Bản có ẩm thực, truyền thống, lễ hội và lịch sử thú vị.'
+      answer: 'Japanese culture, because it has interesting food and traditions.',
+      answerVi: 'Văn hóa Nhật Bản, vì nó có ẩm thực và truyền thống thú vị.'
     },
     {
       id: 'u4-q9',
       level: 'Part 1 & 2',
       question: 'Do young people in your country follow foreign fashion trends?',
       questionVi: 'Giới trẻ ở nước bạn có chạy theo xu hướng thời trang nước ngoài không?',
-      answer: 'Yes, many young people follow fashion trends from Korea, Japan, the US, and other countries.',
-      answerVi: 'Có, nhiều bạn trẻ chạy theo xu hướng thời trang từ Hàn Quốc, Nhật Bản, Mỹ và các nước khác.'
+      answer: 'Yes, many follow trends from Korea, Japan, and the US.',
+      answerVi: 'Có, nhiều bạn trẻ theo xu hướng từ Hàn Quốc, Nhật Bản và Mỹ.'
     },
     {
       id: 'u4-q10',
       level: 'Part 1 & 2',
       question: 'How has globalisation changed the way people dress?',
       questionVi: 'Toàn cầu hóa đã thay đổi cách ăn mặc của mọi người như thế nào?',
-      answer: 'People can easily see international fashion trends on social media. As a result, many people wear similar styles around the world.',
-      answerVi: 'Mọi người có thể dễ dàng xem các xu hướng thời trang quốc tế trên mạng xã hội. Kết quả là nhiều người mặc các phong cách tương tự nhau trên khắp thế giới.'
+      answer: 'People follow online trends and wear similar styles.',
+      answerVi: 'Mọi người theo xu hướng trực tuyến và mặc các phong cách tương tự nhau.'
     },
     {
       id: 'u4-q16',
       level: 'Part 1 & 2 (Câu 16)',
       question: 'What is one advantage of globalisation?',
       questionVi: 'Một lợi ích của toàn cầu hóa là gì?',
-      answer: 'One advantage is that people can learn about other countries more easily. We can also have more choices of products, food, and entertainment.',
-      answerVi: 'Một lợi ích là mọi người có thể tìm hiểu về các nước khác dễ dàng hơn. Chúng ta cũng có nhiều lựa chọn hơn về sản phẩm, đồ ăn và giải trí.'
+      answer: 'We have more choices of products, food, and entertainment.',
+      answerVi: 'Chúng ta có nhiều lựa chọn hơn về sản phẩm, đồ ăn và giải trí.'
     },
     {
       id: 'u4-q17',
       level: 'Part 1 & 2 (Câu 17)',
       question: 'What is one disadvantage of globalisation?',
       questionVi: 'Một bất lợi của toàn cầu hóa là gì?',
-      answer: 'One disadvantage is that some traditional customs may become less popular, especially among young people.',
-      answerVi: 'Một bất lợi là một số phong tục truyền thống có thể trở nên kém phổ biến hơn, đặc biệt là trong giới trẻ.'
+      answer: 'Some traditional customs may slowly disappear.',
+      answerVi: 'Một số phong tục truyền thống có thể dần biến mất.'
     },
     {
       id: 'u4-q18',
       level: 'Part 1 & 2 (Câu 18)',
       question: 'Is globalisation good for young people?',
       questionVi: 'Toàn cầu hóa có tốt cho người trẻ không?',
-      answer: 'I think it can be good because young people can learn new things and communicate with people from different countries.',
-      answerVi: 'Tôi nghĩ nó có thể tốt vì người trẻ có thể học hỏi những điều mới và giao tiếp với mọi người từ các quốc gia khác nhau.'
+      answer: 'Yes, because they can learn new things and communicate easily.',
+      answerVi: 'Có, vì các bạn trẻ có thể học điều mới và giao tiếp dễ dàng.'
     }
   ],
   topics: [

@@ -11,200 +11,200 @@ window.DTU_DATA.unit3 = {
       level: 'Speaking Q1–20',
       question: 'What is energy?',
       questionVi: 'Năng lượng là gì?',
-      answer: 'Energy is the power we need to do things. We use energy to cook, travel, work, and use electrical devices.',
-      answerVi: 'Năng lượng là sức mạnh chúng ta cần để làm mọi việc. Chúng ta dùng năng lượng để nấu ăn, đi lại, làm việc và sử dụng các thiết bị điện.'
+      answer: 'Energy is the power we use to live and work.',
+      answerVi: 'Năng lượng là sức mạnh chúng ta dùng để sống và làm việc.'
     },
     {
       id: 'u3-q2',
       level: 'Speaking Q1–20',
       question: 'What types of energy do you know?',
       questionVi: 'Bạn biết những loại năng lượng nào?',
-      answer: 'I know solar energy, wind energy, hydropower, and fossil fuels such as coal and oil.',
-      answerVi: 'Tôi biết năng lượng mặt trời, năng lượng gió, thủy điện và nhiên liệu hóa thạch như than đá và dầu mỏ.'
+      answer: 'I know solar energy, wind energy, hydropower, and coal.',
+      answerVi: 'Tôi biết năng lượng mặt trời, năng lượng gió, thủy điện và than đá.'
     },
     {
       id: 'u3-q3',
       level: 'Speaking Q1–20',
       question: 'What is solar energy?',
       questionVi: 'Năng lượng mặt trời là gì?',
-      answer: 'Solar energy is energy from the sun. We can use solar panels to produce electricity.',
-      answerVi: 'Năng lượng mặt trời là năng lượng từ mặt trời. Chúng ta có thể dùng các tấm pin mặt trời để tạo ra điện.'
+      answer: 'It is clean energy from the sun.',
+      answerVi: 'Đó là năng lượng sạch từ mặt trời.'
     },
     {
       id: 'u3-q4',
       level: 'Speaking Q1–20',
       question: 'What is wind energy?',
       questionVi: 'Năng lượng gió là gì?',
-      answer: 'Wind energy comes from the wind. Wind turbines can use wind to produce electricity.',
-      answerVi: 'Năng lượng gió đến từ gió. Tuabin gió có thể sử dụng gió để tạo ra điện.'
+      answer: 'It is energy made from the wind.',
+      answerVi: 'Đó là năng lượng được tạo ra từ gió.'
     },
     {
       id: 'u3-q5',
       level: 'Speaking Q1–20',
       question: 'What is hydropower?',
       questionVi: 'Thủy điện là gì?',
-      answer: 'Hydropower is energy from moving water. It can be used to produce electricity.',
-      answerVi: 'Thủy điện là năng lượng từ dòng nước chuyển động. Nó có thể được dùng để sản xuất điện.'
+      answer: 'It is energy from moving water.',
+      answerVi: 'Đó là năng lượng từ dòng nước chuyển động.'
     },
     {
       id: 'u3-q6',
       level: 'Speaking Q1–20',
       question: 'What are fossil fuels?',
       questionVi: 'Nhiên liệu hóa thạch là gì?',
-      answer: 'Fossil fuels are natural resources such as coal, oil, and natural gas. They are used to produce energy.',
-      answerVi: 'Nhiên liệu hóa thạch là các tài nguyên thiên nhiên như than đá, dầu mỏ và khí tự nhiên. Chúng được dùng để tạo ra năng lượng.'
+      answer: 'They are coal, oil, and natural gas.',
+      answerVi: 'Đó là than đá, dầu mỏ và khí tự nhiên.'
     },
     {
       id: 'u3-q7',
       level: 'Speaking Q1–20',
       question: 'What energy do you use at home?',
       questionVi: 'Bạn sử dụng năng lượng gì ở nhà?',
-      answer: 'I use electricity for lights, fans, air conditioners, refrigerators, and other electrical devices.',
-      answerVi: 'Tôi dùng điện cho đèn, quạt, máy điều hòa, tủ lạnh và các thiết bị điện khác.'
+      answer: 'I use electricity for lights, fans, and appliances.',
+      answerVi: 'Tôi dùng điện cho đèn, quạt và các thiết bị gia dụng.'
     },
     {
       id: 'u3-q8',
       level: 'Speaking Q1–20',
       question: 'How can you save energy at home?',
       questionVi: 'Bạn có thể tiết kiệm năng lượng ở nhà bằng cách nào?',
-      answer: 'I can turn off the lights when I leave a room. I can also unplug electrical devices when I don’t use them.',
-      answerVi: 'Tôi có thể tắt đèn khi rời khỏi phòng. Tôi cũng có thể rút phích cắm các thiết bị điện khi không sử dụng.'
+      answer: 'I turn off lights and unplug chargers when not needed.',
+      answerVi: 'Tôi tắt đèn và rút phích cắm sạc khi không cần dùng.'
     },
     {
       id: 'u3-q9',
       level: 'Speaking Q1–20',
       question: 'Do you use a lot of electricity?',
       questionVi: 'Bạn có sử dụng nhiều điện không?',
-      answer: 'Yes, I use quite a lot of electricity, especially for air conditioning and household appliances.',
-      answerVi: 'Có, tôi dùng khá nhiều điện, đặc biệt là cho máy điều hòa và các thiết bị gia dụng.'
+      answer: 'Yes, mostly for the air conditioner and lights.',
+      answerVi: 'Có, chủ yếu cho máy điều hòa và đèn điện.'
     },
     {
       id: 'u3-q10',
       level: 'Speaking Q1–20',
       question: 'Why is it important to save energy?',
       questionVi: 'Tại sao việc tiết kiệm năng lượng lại quan trọng?',
-      answer: 'It is important because saving energy can reduce our electricity bills and protect the environment.',
-      answerVi: 'Điều đó quan trọng vì tiết kiệm năng lượng giúp giảm hóa đơn tiền điện và bảo vệ môi trường.'
+      answer: 'Because it saves money and protects the environment.',
+      answerVi: 'Vì nó giúp tiết kiệm tiền và bảo vệ môi trường.'
     },
     {
       id: 'u3-q11',
       level: 'Speaking Q1–20',
       question: 'What is a renewable resource?',
       questionVi: 'Tài nguyên tái tạo là gì?',
-      answer: 'A renewable resource is a resource that can be replaced naturally. Sunlight, wind, and water are examples.',
-      answerVi: 'Tài nguyên tái tạo là tài nguyên có thể được bổ sung một cách tự nhiên. Ánh nắng mặt trời, gió và nước là những ví dụ.'
+      answer: 'It is energy that never runs out, like sunlight and wind.',
+      answerVi: 'Đó là nguồn năng lượng không bao giờ cạn kiệt, như ánh nắng và gió.'
     },
     {
       id: 'u3-q12',
       level: 'Speaking Q1–20',
       question: 'What is a non-renewable resource?',
       questionVi: 'Tài nguyên không tái tạo là gì?',
-      answer: 'A non-renewable resource is a resource that can run out. Coal, oil, and natural gas are examples.',
-      answerVi: 'Tài nguyên không tái tạo là tài nguyên có thể bị cạn kiệt. Than đá, dầu mỏ và khí tự nhiên là những ví dụ.'
+      answer: 'It is energy that can run out, like coal and oil.',
+      answerVi: 'Đó là nguồn năng lượng có thể cạn kiệt, như than đá và dầu mỏ.'
     },
     {
       id: 'u3-q13',
       level: 'Speaking Q1–20',
       question: 'Which renewable energy do you like?',
       questionVi: 'Bạn thích loại năng lượng tái tạo nào?',
-      answer: 'I like solar energy because it is clean and comes from the sun.',
-      answerVi: 'Tôi thích năng lượng mặt trời vì nó sạch và đến từ mặt trời.'
+      answer: 'I like solar energy because it is clean.',
+      answerVi: 'Tôi thích năng lượng mặt trời vì nó sạch.'
     },
     {
       id: 'u3-q14',
       level: 'Speaking Q1–20',
       question: 'Do you think solar energy is useful?',
       questionVi: 'Bạn có nghĩ năng lượng mặt trời hữu ích không?',
-      answer: 'Yes, I do. Solar energy can produce electricity and help reduce the use of fossil fuels.',
-      answerVi: 'Có, tôi nghĩ vậy. Năng lượng mặt trời có thể tạo ra điện và giúp giảm việc sử dụng nhiên liệu hóa thạch.'
+      answer: 'Yes, because it makes clean electricity and saves money.',
+      answerVi: 'Có, vì nó tạo ra điện sạch và tiết kiệm tiền.'
     },
     {
       id: 'u3-q15',
       level: 'Speaking Q1–20',
       question: 'What can students do to save energy?',
       questionVi: 'Học sinh/sinh viên có thể làm gì để tiết kiệm năng lượng?',
-      answer: 'Students can turn off lights and computers when they are not using them. They can also use less air conditioning.',
-      answerVi: 'Sinh viên có thể tắt đèn và máy tính khi không sử dụng. Họ cũng có thể dùng máy lạnh ít lại.'
+      answer: 'They can turn off lights, computers, and fans when leaving.',
+      answerVi: 'Các bạn có thể tắt đèn, máy tính và quạt khi rời đi.'
     },
     {
       id: 'u3-q16',
       level: 'Speaking Q1–20',
       question: 'How can we reduce the use of fossil fuels?',
       questionVi: 'Làm thế nào chúng ta có thể giảm việc sử dụng nhiên liệu hóa thạch?',
-      answer: 'We can use more renewable energy. We can also walk, cycle, or use public transportation instead of using cars.',
-      answerVi: 'Chúng ta có thể dùng nhiều năng lượng tái tạo hơn. Chúng ta cũng có thể đi bộ, đạp xe hoặc dùng phương tiện công cộng thay vì đi ô tô.'
+      answer: 'We can use solar energy, walk, or cycle more.',
+      answerVi: 'Chúng ta có thể dùng năng lượng mặt trời, đi bộ hoặc đạp xe nhiều hơn.'
     },
     {
       id: 'u3-q17',
       level: 'Speaking Q1–20',
       question: 'What happens if we waste energy?',
       questionVi: 'Điều gì xảy ra nếu chúng ta lãng phí năng lượng?',
-      answer: 'We use more natural resources and produce more pollution. We may also have higher electricity bills.',
-      answerVi: 'Chúng ta tiêu tốn nhiều tài nguyên thiên nhiên hơn và gây ra nhiều ô nhiễm hơn. Chúng ta cũng có thể phải trả hóa đơn tiền điện cao hơn.'
+      answer: 'We pay higher electricity bills and cause more pollution.',
+      answerVi: 'Chúng ta trả tiền điện cao hơn và gây ra nhiều ô nhiễm hơn.'
     },
     {
       id: 'u3-q18',
       level: 'Speaking Q1–20',
       question: 'Do you think renewable energy is important for the future?',
       questionVi: 'Bạn có nghĩ năng lượng tái tạo quan trọng cho tương lai không?',
-      answer: 'Yes, I do. Renewable energy is important because it is cleaner and can help protect the environment.',
-      answerVi: 'Có, tôi nghĩ vậy. Năng lượng tái tạo rất quan trọng vì nó sạch hơn và có thể giúp bảo vệ môi trường.'
+      answer: 'Yes, because it is clean and protects the environment.',
+      answerVi: 'Có, vì nó sạch và bảo vệ môi trường.'
     },
     {
       id: 'u3-q19',
       level: 'Speaking Q1–20',
       question: 'What can your family do to save energy?',
       questionVi: 'Gia đình bạn có thể làm gì để tiết kiệm năng lượng?',
-      answer: 'My family can turn off lights, use energy-saving bulbs, and avoid using air conditioning too much.',
-      answerVi: 'Gia đình tôi có thể tắt đèn, dùng bóng đèn tiết kiệm điện và tránh sử dụng máy lạnh quá nhiều.'
+      answer: 'We can use LED bulbs and turn off lights.',
+      answerVi: 'Gia đình tôi có thể dùng bóng đèn LED và tắt đèn.'
     },
     {
       id: 'u3-q20',
       level: 'Speaking Q1–20',
       question: 'What is the easiest way to save energy?',
       questionVi: 'Cách dễ nhất để tiết kiệm năng lượng là gì?',
-      answer: 'I think the easiest way is to turn off lights and electrical devices when we don’t need them.',
-      answerVi: 'Tôi nghĩ cách dễ nhất là tắt đèn và các thiết bị điện khi chúng ta không cần đến chúng.'
+      answer: 'Turn off lights and devices when not in use.',
+      answerVi: 'Tắt đèn và các thiết bị khi không sử dụng.'
     },
     {
       id: 'u3-q21',
       level: 'Short Discussion',
       question: 'If you could choose one type of renewable energy for your city, what would you choose?',
       questionVi: 'Nếu bạn có thể chọn một loại năng lượng tái tạo cho thành phố của mình, bạn sẽ chọn loại nào?',
-      answer: 'I would choose solar energy because my city gets a lot of sunshine.',
-      answerVi: 'Tôi sẽ chọn năng lượng mặt trời vì thành phố của tôi nhận được rất nhiều ánh nắng.'
+      answer: 'Solar energy, because my city gets a lot of sunshine.',
+      answerVi: 'Năng lượng mặt trời, vì thành phố tôi nhận được rất nhiều nắng.'
     },
     {
       id: 'u3-q22',
       level: 'Short Discussion',
       question: 'Would you like to have solar panels on your house? Why?',
       questionVi: 'Bạn có muốn lắp các tấm pin mặt trời trên nhà mình không? Tại sao?',
-      answer: 'Yes, I would. Solar panels can produce electricity from sunlight and help reduce electricity costs.',
-      answerVi: 'Có, tôi muốn. Tấm pin mặt trời có thể tạo ra điện từ ánh nắng và giúp giảm chi phí tiền điện.'
+      answer: 'Yes, because they help reduce my electricity bills.',
+      answerVi: 'Có, vì chúng giúp giảm hóa đơn tiền điện của tôi.'
     },
     {
       id: 'u3-q23',
       level: 'Short Discussion',
       question: 'What are some advantages of solar energy?',
       questionVi: 'Một số ưu điểm của năng lượng mặt trời là gì?',
-      answer: 'It is clean, renewable, and comes from the sun. It can also help reduce pollution.',
-      answerVi: 'Nó sạch, có thể tái tạo và đến từ mặt trời. Nó cũng giúp giảm ô nhiễm.'
+      answer: 'It is clean, renewable, and reduces pollution.',
+      answerVi: 'Nó sạch, có thể tái tạo và giúp giảm ô nhiễm.'
     },
     {
       id: 'u3-q24',
       level: 'Short Discussion',
       question: 'Which do you prefer: solar energy or fossil fuels? Why?',
       questionVi: 'Bạn thích cái nào hơn: năng lượng mặt trời hay nhiên liệu hóa thạch? Tại sao?',
-      answer: 'I prefer solar energy because it is cleaner and better for the environment.',
-      answerVi: 'Tôi thích năng lượng mặt trời hơn vì nó sạch hơn và tốt hơn cho môi trường.'
+      answer: 'I prefer solar energy because it is cleaner and greener.',
+      answerVi: 'Tôi thích năng lượng mặt trời hơn vì nó sạch và xanh hơn.'
     },
     {
       id: 'u3-q25',
       level: 'Short Discussion',
       question: 'Which is better for short trips: walking, cycling, or going by motorbike? Why?',
       questionVi: 'Đối với những chuyến đi ngắn, cái nào tốt hơn: đi bộ, đạp xe hay đi xe máy? Tại sao?',
-      answer: 'I think walking or cycling is better because it doesn’t use fuel and is good for our health.',
-      answerVi: 'Tôi nghĩ đi bộ hoặc đạp xe tốt hơn vì không tốn nhiên liệu và tốt cho sức khỏe.'
+      answer: 'Walking or cycling, because it saves fuel and improves health.',
+      answerVi: 'Đi bộ hoặc đạp xe, vì vừa tiết kiệm nhiên liệu vừa tốt cho sức khỏe.'
     }
   ],
   vocabulary: [

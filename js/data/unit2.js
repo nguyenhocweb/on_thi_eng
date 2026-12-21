@@ -11,184 +11,184 @@ window.DTU_DATA.unit2 = {
       level: 'Basic',
       question: 'What kind of clothes do you usually wear?',
       questionVi: 'Bạn thường mặc loại quần áo nào?',
-      answer: 'I usually wear T-shirts, jeans, and sneakers because they are comfortable and easy to wear.',
-      answerVi: 'Tôi thường mặc áo thun, quần jeans và giày thể thao vì chúng thoải mái và dễ mặc.'
+      answer: 'I usually wear T-shirts and jeans because they are comfortable.',
+      answerVi: 'Tôi thường mặc áo thun và quần jeans vì chúng thoải mái.'
     },
     {
       id: 'u2-q2',
       level: 'Basic',
       question: 'What is your favorite piece of clothing?',
       questionVi: 'Món đồ quần áo yêu thích của bạn là gì?',
-      answer: 'My favorite piece of clothing is my denim jacket. I can wear it with many different outfits.',
-      answerVi: 'Món đồ yêu thích của tôi là chiếc áo khoác denim. Tôi có thể mặc nó với nhiều bộ trang phục khác nhau.'
+      answer: 'My favorite is my denim jacket. It is very stylish.',
+      answerVi: 'Món đồ yêu thích của tôi là áo khoác denim. Nó rất phong cách.'
     },
     {
       id: 'u2-q3',
       level: 'Basic',
       question: 'What color do you like wearing?',
       questionVi: 'Bạn thích mặc màu gì?',
-      answer: 'I like wearing blue because it is simple and easy to match with other colors.',
-      answerVi: 'Tôi thích mặc màu xanh dương vì nó đơn giản và dễ phối với các màu khác.'
+      answer: 'I like wearing blue because it is easy to match.',
+      answerVi: 'Tôi thích mặc màu xanh dương vì nó dễ phối đồ.'
     },
     {
       id: 'u2-q4',
       level: 'Basic',
       question: 'Do you prefer jeans or skirts/dresses? Why?',
       questionVi: 'Bạn thích quần jeans hay chân váy/váy hơn? Tại sao?',
-      answer: 'I prefer jeans because they are comfortable and practical for everyday activities.',
-      answerVi: 'Tôi thích quần jeans hơn vì chúng thoải mái và thiết thực cho các hoạt động hằng ngày.'
+      answer: 'I prefer jeans because they are very comfortable.',
+      answerVi: 'Tôi thích quần jeans hơn vì chúng rất thoải mái.'
     },
     {
       id: 'u2-q5',
       level: 'Basic',
       question: 'What do you usually wear to school or work?',
       questionVi: 'Bạn thường mặc gì khi đi học hoặc đi làm?',
-      answer: 'I usually wear a shirt, trousers, and comfortable shoes to work.',
-      answerVi: 'Tôi thường mặc áo sơ mi, quần tây và giày thoải mái khi đi làm.'
+      answer: 'I usually wear a shirt, trousers, and sneakers.',
+      answerVi: 'Tôi thường mặc áo sơ mi, quần tây và giày thể thao.'
     },
     {
       id: 'u2-q6',
       level: 'Basic',
       question: 'Do you like wearing T-shirts?',
       questionVi: 'Bạn có thích mặc áo thun không?',
-      answer: 'Yes, I do. T-shirts are comfortable, simple, and suitable for many occasions.',
-      answerVi: 'Có, tôi thích. Áo thun thoải mái, đơn giản và phù hợp cho nhiều dịp.'
+      answer: 'Yes, I do. They are simple and comfortable.',
+      answerVi: 'Có, tôi thích. Chúng đơn giản và thoải mái.'
     },
     {
       id: 'u2-q7',
       level: 'Basic',
       question: 'How often do you buy new clothes?',
       questionVi: 'Bạn có thường mua quần áo mới không?',
-      answer: 'I usually buy new clothes every few months, especially when I need something new.',
-      answerVi: 'Tôi thường mua quần áo mới vài tháng một lần, đặc biệt là khi tôi cần đồ mới.'
+      answer: 'I usually buy new clothes every few months.',
+      answerVi: 'Tôi thường mua quần áo mới vài tháng một lần.'
     },
     {
       id: 'u2-q8',
       level: 'Basic',
       question: 'Where do you usually buy your clothes?',
       questionVi: 'Bạn thường mua quần áo ở đâu?',
-      answer: 'I usually buy clothes at shopping malls or online because there are many choices.',
-      answerVi: 'Tôi thường mua quần áo ở trung tâm thương mại hoặc mua trực tuyến vì có nhiều lựa chọn.'
+      answer: 'I usually buy clothes online or at shopping malls.',
+      answerVi: 'Tôi thường mua quần áo trực tuyến hoặc ở trung tâm thương mại.'
     },
     {
       id: 'u2-q9',
       level: 'Basic',
       question: 'Do you prefer comfortable clothes or fashionable clothes?',
       questionVi: 'Bạn thích quần áo thoải mái hay quần áo hợp thời trang hơn?',
-      answer: 'I prefer comfortable clothes because I want to feel relaxed when I wear them.',
-      answerVi: 'Tôi thích quần áo thoải mái hơn vì tôi muốn cảm thấy thư giãn khi mặc chúng.'
+      answer: 'I prefer comfortable clothes because they help me relax.',
+      answerVi: 'Tôi thích quần áo thoải mái hơn vì chúng giúp tôi thư giãn.'
     },
     {
       id: 'u2-q10',
       level: 'Basic',
       question: 'What do you usually wear at the weekend?',
       questionVi: 'Bạn thường mặc gì vào cuối tuần?',
-      answer: 'I usually wear a T-shirt, shorts or jeans, and sneakers at the weekend.',
-      answerVi: 'Tôi thường mặc áo thun, quần short hoặc quần jeans và giày thể thao vào cuối tuần.'
+      answer: 'I usually wear a T-shirt, shorts, and sneakers.',
+      answerVi: 'Tôi thường mặc áo thun, quần short và giày thể thao.'
     },
     {
       id: 'u2-q11',
       level: 'Personal Style · A2–B1',
       question: 'Do you like following fashion trends?',
       questionVi: 'Bạn có thích chạy theo xu hướng thời trang không?',
-      answer: 'Sometimes. I like looking at new trends, but I don’t always follow them.',
-      answerVi: 'Thỉnh thoảng. Tôi thích xem các xu hướng mới, nhưng không phải lúc nào cũng chạy theo chúng.'
+      answer: 'Sometimes, but I only follow trends I like.',
+      answerVi: 'Thỉnh thoảng, nhưng tôi chỉ theo những xu hướng tôi thích.'
     },
     {
       id: 'u2-q12',
       level: 'Personal Style · A2–B1',
       question: 'Is fashion important to you? Why or why not?',
       questionVi: 'Thời trang có quan trọng với bạn không? Tại sao có hoặc tại sao không?',
-      answer: 'Fashion is quite important to me because clothes can show my personality. However, comfort is more important to me.',
-      answerVi: 'Thời trang khá quan trọng với tôi vì quần áo có thể thể hiện cá tính. Tuy nhiên, sự thoải mái quan trọng hơn với tôi.'
+      answer: 'Yes, because clothes show my style, but comfort is more important.',
+      answerVi: 'Có, vì quần áo thể hiện phong cách của tôi, nhưng sự thoải mái quan trọng hơn.'
     },
     {
       id: 'u2-q13',
       level: 'Personal Style · A2–B1',
       question: 'Do you prefer simple or colorful clothes?',
       questionVi: 'Bạn thích quần áo đơn giản hay nhiều màu sắc hơn?',
-      answer: 'I prefer simple clothes because they are easy to match and suitable for many situations.',
-      answerVi: 'Tôi thích quần áo đơn giản hơn vì chúng dễ phối đồ và phù hợp với nhiều tình huống.'
+      answer: 'I prefer simple clothes because they are easy to match.',
+      answerVi: 'Tôi thích quần áo đơn giản hơn vì chúng dễ phối đồ.'
     },
     {
       id: 'u2-q14',
       level: 'Personal Style · A2–B1',
       question: 'Do you prefer buying clothes online or in a store?',
       questionVi: 'Bạn thích mua quần áo trực tuyến hay tại cửa hàng hơn?',
-      answer: 'I prefer buying clothes in a store because I can try them on and check the size.',
-      answerVi: 'Tôi thích mua quần áo tại cửa hàng hơn vì tôi có thể mặc thử và kiểm tra kích cỡ.'
+      answer: 'I prefer stores because I can try clothes on.',
+      answerVi: 'Tôi thích mua ở cửa hàng hơn vì tôi có thể mặc thử quần áo.'
     },
     {
       id: 'u2-q15',
       level: 'Personal Style · A2–B1',
       question: 'Do you think your style has changed over the years?',
       questionVi: 'Bạn có nghĩ phong cách của mình đã thay đổi qua nhiều năm không?',
-      answer: 'Yes, it has. When I was younger, I liked colorful clothes. Now, I prefer simple and comfortable clothes.',
-      answerVi: 'Có chứ. Khi còn nhỏ, tôi thích quần áo nhiều màu sắc. Bây giờ, tôi thích quần áo đơn giản và thoải mái hơn.'
+      answer: 'Yes. Before, I liked colorful clothes, now I prefer simple clothes.',
+      answerVi: 'Có. Trước đây tôi thích đồ nhiều màu sắc, giờ tôi thích đồ đơn giản.'
     },
     {
       id: 'u2-q16',
       level: 'Personal Style · A2–B1',
       question: 'Why do people follow fashion trends?',
       questionVi: 'Tại sao mọi người lại chạy theo xu hướng thời trang?',
-      answer: 'People follow fashion trends because they want to look good, feel confident, and fit in with others.',
-      answerVi: 'Mọi người chạy theo xu hướng thời trang vì muốn trông đẹp hơn, cảm thấy tự tin và hòa nhập với mọi người.'
+      answer: 'Because they want to look good and feel confident.',
+      answerVi: 'Vì họ muốn trông đẹp hơn và cảm thấy tự tin.'
     },
     {
       id: 'u2-q17',
       level: 'Personal Style · A2–B1',
       question: 'What are the advantages and disadvantages of following fashion trends?',
       questionVi: 'Ưu điểm và nhược điểm của việc chạy theo xu hướng thời trang là gì?',
-      answer: 'One advantage is that you can look modern and stylish. However, following trends can be expensive, and some trends may not be comfortable.',
-      answerVi: 'Một ưu điểm là bạn có thể trông hiện đại và phong cách. Tuy nhiên, chạy theo xu hướng có thể tốn kém và một số xu hướng có thể không thoải mái.'
+      answer: 'It helps you look stylish, but it can be expensive and uncomfortable.',
+      answerVi: 'Nó giúp bạn trông phong cách, nhưng có thể tốn kém và không thoải mái.'
     },
     {
       id: 'u2-q18',
       level: 'Personal Style · A2–B1',
       question: 'Do you think fashion is a good way to express your personality?',
       questionVi: 'Bạn có nghĩ thời trang là một cách hay để thể hiện cá tính không?',
-      answer: 'Yes, I do. People can use their clothes, colors, and accessories to show their personality and interests.',
-      answerVi: 'Có, tôi nghĩ vậy. Mọi người có thể dùng quần áo, màu sắc và phụ kiện để thể hiện cá tính và sở thích của mình.'
+      answer: 'Yes. Our clothes and colors can show our personality.',
+      answerVi: 'Có. Quần áo và màu sắc có thể thể hiện cá tính của chúng ta.'
     },
     {
       id: 'u2-q19',
       level: 'Personal Style · A2–B1',
       question: 'Is it better to buy cheap clothes or high-quality clothes?',
       questionVi: 'Mua quần áo rẻ tiền hay quần áo chất lượng cao thì tốt hơn?',
-      answer: 'I think it is better to buy good-quality clothes because they usually last longer. However, price is also important.',
-      answerVi: 'Tôi nghĩ mua quần áo chất lượng tốt sẽ tốt hơn vì chúng thường bền hơn. Tuy nhiên, giá cả cũng rất quan trọng.'
+      answer: 'High-quality clothes are better because they last longer.',
+      answerVi: 'Quần áo chất lượng cao tốt hơn vì chúng bền lâu hơn.'
     },
     {
       id: 'u2-q20',
       level: 'Personal Style · A2–B1',
       question: 'Do you think sustainable fashion will become more popular in the future?',
       questionVi: 'Bạn có nghĩ thời trang bền vững sẽ trở nên phổ biến hơn trong tương lai không?',
-      answer: 'Yes, I think so. More people are becoming interested in protecting the environment, so they may choose eco-friendly clothes.',
-      answerVi: 'Có, tôi nghĩ vậy. Ngày càng nhiều người quan tâm đến việc bảo vệ môi trường, nên họ có thể chọn quần áo thân thiện với môi trường.'
+      answer: 'Yes, because more people want to protect the environment.',
+      answerVi: 'Có, vì ngày càng nhiều người muốn bảo vệ môi trường.'
     },
     {
       id: 'u2-q21',
       level: 'Discussion · B1',
       question: '“Fashion is a way to show your individuality.” Do you agree?',
       questionVi: '“Thời trang là một cách thể hiện cá tính riêng.” Bạn có đồng ý không?',
-      answer: 'Yes, I agree. Everyone has a different style, and the clothes we choose can show our personality and interests.',
-      answerVi: 'Có, tôi đồng ý. Mỗi người có một phong cách khác nhau, và trang phục chúng ta chọn có thể thể hiện cá tính và sở thích.'
+      answer: 'Yes, I agree. Clothes show our own style.',
+      answerVi: 'Có, tôi đồng ý. Quần áo thể hiện phong cách riêng của chúng ta.'
     },
     {
       id: 'u2-q22',
       level: 'Discussion · B1',
       question: 'Would you rather be fashionable or comfortable? Why?',
       questionVi: 'Bạn thà ăn mặc hợp thời trang hay thoải mái? Tại sao?',
-      answer: 'I would rather be comfortable. I think looking good is important, but I feel better when my clothes are comfortable.',
-      answerVi: 'Tôi thà mặc thoải mái. Tôi nghĩ ăn mặc đẹp cũng quan trọng, nhưng tôi cảm thấy dễ chịu hơn khi quần áo thoải mái.'
+      answer: 'I would rather be comfortable because I feel more relaxed.',
+      answerVi: 'Tôi thà mặc thoải mái vì tôi cảm thấy thư giãn hơn.'
     },
     {
       id: 'u2-q23',
       level: 'Discussion · B1',
       question: 'What makes someone a trendsetter?',
       questionVi: 'Điều gì tạo nên một người dẫn đầu xu hướng?',
-      answer: 'A trendsetter is someone who creates or introduces new fashion ideas. They often have a unique style and influence other people.',
-      answerVi: 'Người dẫn đầu xu hướng là người tạo ra hoặc giới thiệu những ý tưởng thời trang mới. Họ thường có phong cách độc đáo và ảnh hưởng đến người khác.'
+      answer: 'They create new styles and influence other people.',
+      answerVi: 'Họ tạo ra phong cách mới và ảnh hưởng đến người khác.'
     }
   ],
   topics: [
